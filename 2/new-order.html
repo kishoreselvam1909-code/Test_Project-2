@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Order | VIP SYSTEM</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="new-order">
+
+<div class="container">
+    <h1>VIP SYSTEM PC Build Tracking System 💻</h1>
+
+    <nav class="tracking-nav">
+        <a href="new-order.html">New Order</a>
+        <a href="index.html">Preparation</a>
+        <a href="video-call.html">Video Call</a>
+        <a href="packing.html">Packing</a>
+        <a href="dispatch.html">Dispatch</a>
+    </nav>
+    <hr>
+
+    <div class="form-section">
+        <h2>New Order Entry</h2>
+        <input type="text" id="customerName" placeholder="Customer Name" required>
+        <input type="text" id="cpuDetails" placeholder="CPU Details (e.g., Intel i7-12700K)" required>
+        <input type="tel" id="contactNumber" placeholder="Contact Number" required maxlength="10" pattern="[0-9]{10}">
+        <input type="text" id="extraThing" placeholder="EXTRA THING (e.g.,UPS,CONVERTOR,SPEAKER)" required>
+        <button id="addOrderBtn" onclick="addOrder()">Add Order</button>
+        <button id="updateOrderBtn" style="display:none;" onclick="updateOrder()">Update Order</button>
+        <button class="export-btn" onclick="exportData()">Export Weekly Tracking (CSV)</button>
+    </div>
+
+    <hr>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

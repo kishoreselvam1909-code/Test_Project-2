@@ -1,0 +1,166 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    color: #333;
+    text-align: center;
+}
+
+.form-section, .tracking-section {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.form-section input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Updated button styling for consistency */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+    background-color: #007BFF;
+    margin-right: 5px;
+    margin-top: 5px;
+}
+
+button:disabled {
+    background-color: #a0a0a0;
+    cursor: not-allowed;
+}
+
+.export-btn {
+    background-color: #28a745;
+    float: right;
+}
+
+.ready-btn {
+    background-color: #4CAF50;
+}
+
+.vid-call-btn {
+    background-color: #007BFF;
+}
+
+.vid-call-done-btn {
+    background-color: #28a745;
+}
+
+.dispatch-btn {
+    background-color: #4af14a;
+}
+
+.undo-btn {
+    background-color: #ff5722;
+}
+
+.delete-btn {
+    background-color: #a72828;
+}
+
+.take-order-btn, .packing-done-btn {
+    background-color: #f39c12;
+}
+
+
+/* Styling for the new multi-page navigation */
+.tracking-nav {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #e9ecef;
+    border-radius: 8px;
+}
+
+.tracking-nav a {
+    text-decoration: none;
+    color: #495057;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.tracking-nav a.active, .tracking-nav a:hover {
+    background-color: #007BFF;
+    color: white;
+}
+
+.stage-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #f9f9f9;
+}
+
+.order-card {
+    border: 1px solid #eee;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    flex: 1 1 30%;
+    min-width: 250px;
+    position: relative;
+}
+
+.order-card .top-right-buttons {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    display: flex;
+    gap: 5px;
+}
+
+.order-card.dispatched-done {
+    background-color: #e6ffed;
+    border: 1px solid #28a745;
+    color: #28a745;
+}
+
+.order-card.order-taken, .order-card.packing-done {
+    background-color: #d4edda;
+    border: 1px solid #28a745;
+}
+
+.order-card p {
+    margin: 5px 0;
+}
+
+.order-card.dispatched-done p {
+    color: #28a745;
+}
+
+.small-export-btn {
+    float: left;
+    margin-left: 0;
+    font-size: 0.8em;
+    padding: 5px 10px;
+}
